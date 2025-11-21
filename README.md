@@ -1,0 +1,2 @@
+# Building-an-Interactive-Sales-Analytics-Dashboard-in-Tableau-A-Complete-Walkthrough
+Recently, I worked on a Tableau project focused on sales analytics, where I built a fully interactive dashboard combining geospatial insights, time-series analysis, and category-wise performance breakdowns. In this article, I’ll walk you through the objectives, key components, and insights revealed by this dashboard.
